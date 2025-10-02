@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "agentic-workflow": {
+      "command": "dotnet",
+      "args": [
+        "run", 
+        "--project", 
+        "c:/Users/rbantu/Downloads/AgenticMcpWorkflow/src/AgenticMcpWorkflow"
+      ],
+      "env": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
